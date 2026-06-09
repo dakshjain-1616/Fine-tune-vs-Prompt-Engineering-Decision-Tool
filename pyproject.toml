@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "finetune-vs-prompt-decision-tool"
+version = "1.0.0"
+description = "A structured experiment runner that determines whether fine-tuning or prompt engineering is the right approach for your task."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[project.scripts]
+finetune-vs-prompt = "src.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "tests*"]
